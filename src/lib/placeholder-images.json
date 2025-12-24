@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "dashboard-summarizer",
+      "description": "An open book on a desk.",
+      "imageUrl": "https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxvcGVuJTIwYm9va3xlbnwwfHx8fDE3NjY1MDE0NTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "open book"
+    },
+    {
+      "id": "dashboard-code-explainer",
+      "description": "A computer screen with code.",
+      "imageUrl": "https://images.unsplash.com/photo-1753998943413-8cba1b923c0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2RlJTIwc2NyZWVufGVufDB8fHx8MTc2NjUwNjUyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code screen"
+    },
+    {
+      "id": "dashboard-resume-builder",
+      "description": "A professional looking resume document.",
+      "imageUrl": "https://images.unsplash.com/photo-1758270703402-f09584bc2912?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyZXN1bWUlMjBkb2N1bWVudHxlbnwwfHx8fDE3NjY0OTYxODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "resume document"
+    },
+    {
+      "id": "dashboard-project-ideas",
+      "description": "A lightbulb representing ideas.",
+      "imageUrl": "https://images.unsplash.com/photo-1619120049170-dd2a873e7b35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxpZGVhJTIwbGlnaHRidWxifGVufDB8fHx8MTc2NjUyMjkyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "idea lightbulb"
+    },
+    {
+      "id": "dashboard-schedule",
+      "description": "A calendar with marked dates.",
+      "imageUrl": "https://images.unsplash.com/photo-1617106400445-2a7a84cec8c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2FsZW5kYXIlMjBzY2hlZHVsZXxlbnwwfHx8fDE3NjY1MDY2NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "calendar schedule"
+    },
+    {
+      "id": "dashboard-q-and-a",
+      "description": "Question marks floating in the air.",
+      "imageUrl": "https://images.unsplash.com/photo-1616593437252-0631aeb95590?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxxdWVzdGlvbiUyMG1hcmtzfGVufDB8fHx8MTc2NjUwMjM1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "question marks"
+    }
+  ]
 }
